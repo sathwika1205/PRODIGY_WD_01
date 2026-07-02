@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Landing Page</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px 8%;background:transparent;transition:.3s;z-index:1000}
+nav.scrolled{background:#1e3a8a;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.logo{color:#fff;font-size:28px;font-weight:bold}
+ul{display:flex;list-style:none} li{margin-left:25px}
+a{text-decoration:none;color:#fff;padding:8px 15px;border-radius:20px;transition:.3s}
+a:hover{background:#ffd43b;color:#000}
+.hero{height:100vh;background:linear-gradient(135deg,#4f46e5,#06b6d4);display:flex;justify-content:center;align-items:center;text-align:center;color:#fff;padding:20px}
+.hero h1{font-size:54px}.hero p{margin:20px 0;font-size:20px;line-height:1.6}
+button{padding:14px 28px;border:none;border-radius:30px;background:#ffd43b;cursor:pointer}
+section{padding:100px 8%} h2{color:#1e3a8a;margin-bottom:20px}
+footer{background:#1e3a8a;color:#fff;text-align:center;padding:20px}
+@media(max-width:768px){nav{flex-direction:column}ul{flex-wrap:wrap;justify-content:center;margin-top:10px}.hero h1{font-size:36px}}
+</style>
+</head>
+<body>
+<nav id="navbar">
+<div class="logo">Landing Page</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<section class="hero" id="home"><div><h1>Welcome to Our Landing Page</h1><p>Responsive page with fixed navigation, hover effects, and scroll color change.</p><button>Get Started</button></div></section>
+<section id="about"><h2>About</h2><p>This page demonstrates responsive design and interactive navigation.</p></section>
+<section id="services"><h2>Services</h2><p>HTML, CSS and JavaScript development.</p></section>
+<section id="contact"><h2>Contact</h2><p>Email: info@example.com</p></section>
+<footer>© 2026 Responsive Landing Page</footer>
+<script>
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{window.scrollY>50?nav.classList.add('scrolled'):nav.classList.remove('scrolled');});
+</script>
+</body></html>
